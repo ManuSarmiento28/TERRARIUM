@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #1a1a2e;
+  color: #e0d6c8;
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 640px;
+  background: #16213e;
+  border: 2px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #a8d5ba;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.tank-wrap {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #2a2a4a;
+  line-height: 0;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  background: #0a0a1a;
+}
+
+.status-bar {
+  text-align: center;
+  padding: 8px 12px;
+  background: #0f0f23;
+  border-radius: 8px;
+  border: 1px solid #2a2a4a;
+  font-size: 12px;
+  color: #7a7a9a;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  background: #0f0f23;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #e0d6c8;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  outline: none;
+}
+
+input[type="text"]:focus { border-color: #a8d5ba; }
+
+button {
+  background: #a8d5ba;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover { background: #8ec5a5; }
